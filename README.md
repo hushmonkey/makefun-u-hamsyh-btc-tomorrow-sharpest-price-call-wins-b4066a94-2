@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94/hushmonkey/makefun-u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94/rank.svg)](https://make.fun/bounty/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94)
 [![reward](https://make.fun/badge/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94/hushmonkey/makefun-u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94/reward.svg)](https://make.fun/bounty/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94)
 
-BTC call for tomorrow: rises to $50,900 as the Fed holds on Dec 9 and spot ETF inflows resume; invalidated by a daily close below $45,700.
+BTC rises tomorrow to $49,800 as a dovish Fed hold on Dec 9 revives spot ETF inflows, invalidated by a daily close below $46,200.
 
 ## Run it
 
